@@ -1,0 +1,13 @@
+.DS_Store
+**/.DS_Store
+
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+*.zip
+*.rar
+
+*.Zone.Identifier
+*Zone.Identifier
+
+archives/
